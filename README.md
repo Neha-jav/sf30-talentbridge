@@ -106,3 +106,32 @@ Could not create a native Roll-Up Summary field on Account to count Job Openings
 **Status:** Day 3 learning and implementation.
 ### Next Step
 Day 4 — Continuing my Salesforce development journey.
+
+## Day 4/30 – Rules That Protect the Data
+
+### What I learned and built
+
+Today I worked on Salesforce Validation Rules and Formula Fields.
+
+**1. Experience_Not_Negative**
+- Created a validation rule on the Candidate object.
+- Prevented users from entering negative total experience.
+- Error message: "Experience cannot be negative."
+
+**2. Job_Must_Be_Open**
+- Created a validation rule on the Application object.
+- Prevented new applications for closed job openings.
+- Used `AND()`, `ISNEW()` and `ISPICKVAL()` functions.
+
+**3. Meets Experience**
+- Created a Formula Field with Checkbox return type.
+- Compared the candidate's total experience with the job's minimum experience.
+- Automatically displays TRUE or FALSE.
+
+### Key Learning
+- Validation Rules help maintain data quality.
+- Formula Fields calculate values automatically.
+- Salesforce formulas can reference related records using relationship fields.
+
+### Next
+Day 5 – Continuing the TalentBridge Salesforce project.
