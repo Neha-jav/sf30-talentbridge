@@ -25,6 +25,37 @@ Day 2 – Continue building the TalentBridge Recruitment Management Application.
 
 **Salesforce 30-Day Challenge | PermiesIntelli**
 
+## Day 3/30 — Candidates and Applications
+
+### Objective
+Built a Candidate object and an Application junction object to manage the many-to-many relationship between candidates and job openings in Salesforce.
+
+### What I Built
+- Created a custom **Candidate** object with Email, Phone, and Total Experience fields.
+- Created a custom **Application** object with Auto Number (APP-{0000}) as its record name.
+- Established two Master-Detail relationships between Application, Job Opening, and Candidate.
+- Added a Stage picklist with Applied, Screening, Interview, Offered, Hired, and Rejected.
+- Created an **Applicant Count** Roll-Up Summary field on Job Opening to count related applications.
+
+### Sample Records Created
+- Priya Sharma — 3 years — Salesforce Developer.
+- Arjun Reddy — 1.5 years — QA Engineer.
+- Sneha Rao — 0 years — QA Engineer.
+
+### Key Learning
+- A junction object connects two objects through two Master-Detail relationships.
+- Roll-Up Summary fields calculate values from related child records.
+- A standard Roll-Up Summary field requires a Master-Detail relationship, not a Lookup relationship.
+
+### Bonus Challenge
+Could not create a native Roll-Up Summary field on Account to count Job Openings because Job Opening has a Lookup relationship with Account.
+
+### Expected Result
+- Salesforce Developer — 1 Applicant.
+- QA Engineer — 2 Applicants.
+
+**Status:** Day 3 learning and implementation.
+
 ### Today's Work
 - Created a custom object: Job Opening (`Job_Opening__c`).
 - Added Client, Status, and Min Experience fields.
@@ -43,3 +74,35 @@ Day 3 — Continuing my Salesforce development journey.
 
 **Challenge:** PermiesIntelli  
 **Hashtag:** #PermiesIntelliSF30
+## Day 3/30 — Candidates and Applications
+
+### Objective
+Built a Candidate object and an Application junction object to manage the many-to-many relationship between candidates and job openings in Salesforce.
+
+### What I Built
+- Created a custom **Candidate** object with Email, Phone, and Total Experience fields.
+- Created a custom **Application** object with Auto Number (APP-{0000}) as its record name.
+- Established two Master-Detail relationships between Application, Job Opening, and Candidate.
+- Added a Stage picklist with Applied, Screening, Interview, Offered, Hired, and Rejected.
+- Created an **Applicant Count** Roll-Up Summary field on Job Opening to count related applications.
+
+### Sample Records Created
+- Priya Sharma — 3 years — Salesforce Developer.
+- Arjun Reddy — 1.5 years — QA Engineer.
+- Sneha Rao — 0 years — QA Engineer.
+
+### Key Learning
+- A junction object connects two objects through two Master-Detail relationships.
+- Roll-Up Summary fields calculate values from related child records.
+- A standard Roll-Up Summary field requires a Master-Detail relationship, not a Lookup relationship.
+
+### Bonus Challenge
+Could not create a native Roll-Up Summary field on Account to count Job Openings because Job Opening has a Lookup relationship with Account.
+
+### Expected Result
+- Salesforce Developer — 1 Applicant.
+- QA Engineer — 2 Applicants.
+
+**Status:** Day 3 learning and implementation.
+### Next Step
+Day 4 — Continuing my Salesforce development journey.
