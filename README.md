@@ -135,3 +135,22 @@ Today I worked on Salesforce Validation Rules and Formula Fields.
 
 ### Next
 Day 5 – Continuing the TalentBridge Salesforce project.
+
+### Day 5/30 — Hiring Manager Permissions
+
+**Objective:** Control what Hiring Managers and Recruiters can access in Salesforce.
+
+**What I implemented:**
+- Created a Hiring Manager user with the Standard User profile.
+- Created the `TB Hiring Manager` permission set with Read access to Job Opening, Candidate, and Application.
+- Configured Application Stage as Read-Only for Hiring Managers.
+- Created the `TB Recruiter` permission set with Read, Create, and Edit access to all three objects.
+- Granted Edit Access to the Application Stage field for Recruiters.
+- Assigned both permission sets to the same user and tested the access differences.
+
+Key Learning:
+Permission Sets allow administrators to extend user permissions without creating multiple profiles. Field-Level Security helps control access to individual fields.
+
+**Testing:** Verified Hiring Manager and Recruiter access by logging in as the test user.
+
+**Status:** Day 5 Completed.
