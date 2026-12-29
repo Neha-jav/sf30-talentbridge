@@ -136,11 +136,12 @@ Today I worked on Salesforce Validation Rules and Formula Fields.
 ### Next
 Day 5 – Continuing the TalentBridge Salesforce project.
 
+
 ### Day 5/30 — Hiring Manager Permissions
 
-**Objective:** Control what Hiring Managers and Recruiters can access in Salesforce.
+Objective: Control what Hiring Managers and Recruiters can access in Salesforce.
 
-**What I implemented:**
+What I implemented:
 - Created a Hiring Manager user with the Standard User profile.
 - Created the `TB Hiring Manager` permission set with Read access to Job Opening, Candidate, and Application.
 - Configured Application Stage as Read-Only for Hiring Managers.
@@ -151,6 +152,22 @@ Day 5 – Continuing the TalentBridge Salesforce project.
 Key Learning:
 Permission Sets allow administrators to extend user permissions without creating multiple profiles. Field-Level Security helps control access to individual fields.
 
-**Testing:** Verified Hiring Manager and Recruiter access by logging in as the test user.
+Testing: Verified Hiring Manager and Recruiter access by logging in as the test user.
 
-**Status:** Day 5 Completed.
+Status: Day 5 Completed.
+
+### Day 6 — Interview Reminder Flow
+
+PermiesIntelli Salesforce 30-Day Challenge
+
+What I worked on:
+- Created a Record-Triggered Flow on the Application object.
+- Configured the flow to trigger when an Application moves to the Interview stage.
+- Used Create Records to create an interview reminder Task.
+- Configured Task Subject, Priority, Assigned To, Related To, and Due Date.
+- Created a Date Formula Resource using `TODAY() + 2`.
+
+Key Learning:
+Learned how Salesforce Record-Triggered Flows automate follow-up tasks based on changes in record values.
+
+Next: Day 7 
