@@ -171,3 +171,64 @@ Key Learning:
 Learned how Salesforce Record-Triggered Flows automate follow-up tasks based on changes in record values.
 
 Next: Day 7 
+
+
+## Day 7 — Apex Developer Console & Partial Save
+
+### Today's Learning
+
+Today, I explored Salesforce Apex using the Developer Console and learned how to insert multiple records, handle errors, and create related records programmatically.
+
+### What I Implemented
+
+- Enabled and accessed Salesforce Developer Console.
+- Executed Anonymous Apex code to insert multiple Candidate records.
+- Tested bulk insertion using the `insert` DML statement.
+- Identified a validation error caused by negative experience for Kiran Kumar.
+- Understood the all-or-none behavior of standard DML operations.
+- Used `Database.insert(people, false)` to implement partial success.
+- Used `Database.SaveResult` to identify successful and failed records.
+- Displayed error messages using `System.debug()`.
+- Automatically created Application records for successfully inserted candidates.
+- Manually added Kiran Kumar with the corrected experience of 1 year.
+- Linked Kiran's Application to the Salesforce Developer Job Opening.
+
+### Key Apex Concepts Learned
+
+| Concept | Purpose |
+|---|---|
+| List | Stores multiple records |
+| DML Insert | Inserts records into Salesforce |
+| Database.insert() | Supports partial record insertion |
+| SaveResult | Checks insertion success or failure |
+| System.debug() | Displays messages in Debug Logs |
+| SOQL | Retrieves records from Salesforce |
+| For Loop | Iterates through records |
+| Validation Rules | Prevents invalid data |
+
+### Challenge / Error Faced
+
+The initial insert operation failed because Kiran Kumar's experience was entered as -1, violating the Experience_Not_Negative validation rule.
+
+### Solution
+
+Replaced the standard `insert` operation with `Database.insert(people, false)` to allow valid records to be saved while reporting errors for invalid records. Then created Applications for successfully inserted candidates.
+
+### Final Result
+
+- Rahul Verma — Candidate inserted successfully.
+- Anita Das — Candidate inserted successfully.
+- Kiran Kumar — Added manually with 1 year of experience.
+- 2 Applications created through Apex.
+- 1 Application created manually for Kiran Kumar.
+- Salesforce Developer Applicant Count verified as 3.
+
+### Key Learning
+
+Learned how to perform bulk DML operations, handle partial failures, debug Apex code, and create related Salesforce records programmatically.
+
+**Next:** Day 8 — Continuing the Salesforce Developer Journey.
+
+#PermiesIntelli #PermiesIntelliSF30 #Salesforce #Apex #DeveloperConsole
+
+
