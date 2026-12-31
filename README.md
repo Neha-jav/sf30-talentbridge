@@ -232,3 +232,20 @@ Learned how to perform bulk DML operations, handle partial failures, debug Apex 
 #PermiesIntelli #PermiesIntelliSF30 #Salesforce #Apex #DeveloperConsole
 
 
+### Day 8 – Apex Duplicate Detection
+
+**Today's Learning:**
+- Created a duplicate Candidate record (Priya S) using Priya Sharma's email in uppercase.
+- Created an Apex class named `CandidateDuplicates`.
+- Implemented the `byEmail()` method to group Candidate records by email address.
+- Implemented the `duplicateEmails()` method to identify duplicate email addresses.
+- Used `toLowerCase()` and `trim()` to normalize email addresses before comparison.
+- Used `Map<String, List<Candidate__c>>` to group records and `Set<String>` to store unique duplicate emails.
+- Executed Anonymous Apex to test the duplicate detection logic.
+- Deleted the temporary duplicate Candidate record after successful testing.
+
+**Key Takeaways:**
+Learned how to use Apex Collections (Map, List, and Set) and implement case-insensitive duplicate email detection.
+
+**Challenge:** PermiesIntelli Salesforce 30-Day Challenge  
+**Project:** TalentBridge
