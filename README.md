@@ -249,3 +249,31 @@ Learned how to use Apex Collections (Map, List, and Set) and implement case-inse
 
 **Challenge:** PermiesIntelli Salesforce 30-Day Challenge  
 **Project:** TalentBridge
+
+
+## Day 9 – SOQL Relationship Queries & Aggregate Functions
+
+### Topics Covered
+- Practiced child-to-parent SOQL relationship queries using `__r`.
+- Retrieved related Account details using `Account__r.Name`.
+- Queried Applications with related Candidate, Job Opening, and Account information.
+- Practiced parent-to-child relationship queries using subqueries.
+- Used `AggregateResult`, `COUNT()` and `GROUP BY` to count Applications by Stage.
+- Implemented Apex bind variables to filter Candidates based on experience.
+- Learned how bind variables help prevent SOQL injection.
+
+### Hands-on Tasks
+1. Retrieved open Job Openings with zero Applications.
+2. Retrieved Applications at the Interview stage.
+3. Retrieved Job Openings along with their related Applications.
+4. Counted Applications grouped by Stage using Apex.
+5. Filtered Candidates with at least 2 years of experience using a bind variable.
+
+### Key Learning
+Learned how to navigate Salesforce object relationships using SOQL, retrieve parent and child records, perform aggregate calculations, and write safer Apex queries using bind variables.
+
+### Screenshots
+Added screenshots of SOQL queries, query results, Apex execution, and Debug Logs.
+
+**Challenge:** PermiesIntelli Salesforce 30-Day Challenge  
+**Day:** 9/30
